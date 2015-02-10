@@ -20,4 +20,5 @@ On Yosemite `brew install --HEAD valgrind`
 
 Having run test1 (above) execute
 
-`valgrind --leak-check=yes ../RTreeLoad`
+`valgrind --leak-check=yes --log-file=log.txt ../RTreeLoad data tree 20 10NN`
+
