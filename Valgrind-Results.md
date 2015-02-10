@@ -1,10 +1,10 @@
-# Setup
+## Setup
 
 git clone https://github.com/libspatialindex/libspatialindex.git
 ./configure --enable-debug=yes
 make
 
-# Valgrind
+## Valgrind
 
 Install Valgrind - http://valgrind.org/
 
