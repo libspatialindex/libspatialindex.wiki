@@ -22,7 +22,7 @@ On Yosemite `brew install --HEAD valgrind`
 
 `cd test/rtree`
 
-`valgrind --leak-check=full --show-reachable=yes --error-limit=no --gen-suppressions=all --log-file=minimalraw.log CRTree`
+`valgrind --leak-check=full --show-reachable=yes --error-limit=no --gen-suppressions=all --log-file=minimalraw.log ./CRTree`
 
 Use this [gist](https://gist.github.com/normanb/a0b5623f61c89e90bd87) to parse the output as follows
 
@@ -32,7 +32,7 @@ Examine the suppression file (default: minimal.supp) to create wildcards or incl
 
 Run the test again as follows
 
-`valgrind --leak-check=full --show-reachable=yes --error-limit=no --suppressions=./minimal.supp --gen-suppressions=all --log-file=rtree.log CRTree`
+`valgrind --leak-check=full --show-reachable=yes --error-limit=no --suppressions=./minimal.supp --gen-suppressions=all --log-file=rtree.log ./CRTree`
 
 Log file is now rtree.log
 
