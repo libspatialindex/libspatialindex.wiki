@@ -10,19 +10,19 @@
 
 `make`
 
-Test;
+## Prerequisites
 
 `cd test/rtree/test1`
 
 `./run`
+
+Run all tests from the test1 directory with the generated data from `run` above.
 
 ## Valgrind
 
 Install Valgrind - http://valgrind.org/
 
 On Yosemite `brew install --HEAD valgrind`
-
-Run test1 (above) to set up the data files.
 
 ## Configure Logging
 
