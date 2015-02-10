@@ -18,7 +18,7 @@ Install Valgrind - http://valgrind.org/
 
 On Yosemite `brew install --HEAD valgrind`
 
-Having run test1 (above) execute
+Run test1 (above) to set up the data files.
 
 (full details - https://wiki.wxwidgets.org/Valgrind_Suppression_File_Howto#Valgrind_and_suppression_files)
 
