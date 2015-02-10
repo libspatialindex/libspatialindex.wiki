@@ -16,7 +16,7 @@ Install Valgrind - http://valgrind.org/
 
 On Yosemite `brew install --HEAD valgrind`
 
-## RTreee
+## RTree
 
 ### Configure Logging
 
