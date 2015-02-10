@@ -24,7 +24,7 @@ On Yosemite `brew install --HEAD valgrind`
 
 Run test1 (above) to set up the data files.
 
-## Configure Loggin
+## Configure Logging
 
 `valgrind --leak-check=full --show-reachable=yes --error-limit=no --gen-suppressions=all --log-file=minimalraw.log ../RTreeLoad data tree 20 10NN`
 
