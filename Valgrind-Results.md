@@ -20,3 +20,4 @@ On Yosemite `brew install --HEAD valgrind`
 
 Having run test1 (above) execute
 
+`valgrind --leak-check=yes ../RTreeLoad`
