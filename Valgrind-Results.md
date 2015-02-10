@@ -20,5 +20,7 @@ On Yosemite `brew install --HEAD valgrind`
 
 Having run test1 (above) execute
 
-`valgrind --leak-check=yes --log-file=log.txt ../RTreeLoad data tree 20 10NN`
+(full details - https://wiki.wxwidgets.org/Valgrind_Suppression_File_Howto#Valgrind_and_suppression_files)
+
+`valgrind --leak-check=full --show-reachable=yes --error-limit=no --gen-suppressions=all --log-file=minimalraw.log ../RTreeLoad data tree 20 10NN`
 
