@@ -6,7 +6,7 @@
 
 `make`
 
-Quick Test;
+Test;
 
 `cd test/rtree/test1`
 
@@ -17,3 +17,6 @@ Quick Test;
 Install Valgrind - http://valgrind.org/
 
 On Yosemite `brew install --HEAD valgrind`
+
+Having run test1 (above) execute
+
