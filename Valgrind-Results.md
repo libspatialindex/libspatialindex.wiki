@@ -32,4 +32,4 @@ Examine the suppression file (default: minimal.supp) to create wildcards or incl
 
 Run the test again as follows
 
-`valgrind --leak-check=full --show-reachable=yes --error-limit=no --suppressions=./minimal.supp --gen-suppressions=all --log-file=minimalraw.log ../RTreeLoad data tree 20 10NN`
+`valgrind --leak-check=full --show-reachable=yes --error-limit=no --suppressions=./minimal.supp --gen-suppressions=all --log-file=rtreeload.log ../RTreeLoad data tree 20 10NN`
