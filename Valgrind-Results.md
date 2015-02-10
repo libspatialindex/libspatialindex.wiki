@@ -2,6 +2,10 @@
 
 `git clone https://github.com/libspatialindex/libspatialindex.git`
 
+`export AM_LDFLAGS=-static` (get around libtool wrappers, particularly on OSX)
+
+`autogen.sh`
+
 `./configure --enable-debug=yes`
 
 `make`
