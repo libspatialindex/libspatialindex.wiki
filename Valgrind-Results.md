@@ -4,7 +4,7 @@
 
 `export AM_LDFLAGS=-static` (get around libtool wrappers, particularly on OSX)
 
-`autogen.sh`
+`./autogen.sh`
 
 `./configure --enable-debug=yes`
 
