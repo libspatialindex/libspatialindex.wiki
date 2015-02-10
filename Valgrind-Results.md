@@ -22,7 +22,7 @@ Run test1 (above) to set up the data files.
 
 ### Load
 
-`valgrind --leak-check=full --show-reachable=yes --error-limit=no --gen-suppressions=all --log-file=minimalraw.log ../RTreeLoad data tree 20 10NN`
+`valgrind --leak-check=full --show-reachable=yes --error-limit=no --gen-suppressions=all --log-file=minimalraw.log ../.libs/RTreeLoad data tree 20 10NN`
 
 Use this [gist](https://gist.github.com/normanb/a0b5623f61c89e90bd87) to parse the output as follows
 
@@ -32,6 +32,6 @@ Examine the suppression file (default: minimal.supp) to create wildcards or incl
 
 Run the test again as follows
 
-`valgrind --leak-check=full --show-reachable=yes --error-limit=no --suppressions=./minimal.supp --gen-suppressions=all --log-file=rtreeload.log ../RTreeLoad data tree 20 10NN`
+`valgrind --leak-check=full --show-reachable=yes --error-limit=no --suppressions=./minimal.supp --gen-suppressions=all --log-file=rtreeload.log ../.libs/RTreeLoad data tree 20 10NN`
 
 Log file is now rtreeload.log
