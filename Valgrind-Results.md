@@ -7,6 +7,7 @@ make
 Quick Test;
 
 `cd test/rtree/test1`
+
 `./run`
 
 ## Valgrind
