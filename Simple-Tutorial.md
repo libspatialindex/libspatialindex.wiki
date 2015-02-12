@@ -1,4 +1,4 @@
-Generally, one accesses all the index implementations through a common interface. 
+Generally, one accesses all the index implementations through a common interface. For example, Property Sets are used for providing a varying set of parameters to common interface, when creating specific implementation instances.
 
 Throughout, the [Type]H alias is used instead of [Type]* for handles. 
 
