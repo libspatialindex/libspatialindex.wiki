@@ -1,4 +1,4 @@
-Generally, one accesses all the index implementations through a common interface, a set of global wrapper/dispatching functions prefixed with Index_. For example, Property Sets are used for providing a varying set of parameters to the common interface, when creating specific implementation instances. 
+Generally, one accesses all the index implementations through a common interface, a set of global wrapper/dispatching functions prefixed with Index_. Property Sets are used for providing a varying set of parameters to the common interface, such as when creating specific implementation instances. 
 
 Throughout, the [Type]H alias is used instead of [Type]* for handles. 
 
